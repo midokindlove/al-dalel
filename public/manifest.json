@@ -2,7 +2,7 @@
   "name": "AL DALEL - الدليل",
   "short_name": "AL DALEL",
   "description": "A bilingual guide to MTA:SA community resources",
-  "start_url": "/",
+  "start_url": "/al-dalel/",
   "display": "standalone",
   "background_color": "#0b0b0b",
   "theme_color": "#1f7a1f"
